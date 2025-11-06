@@ -530,13 +530,14 @@ class Results_600(unittest.TextTestResult):
 
 if __name__ == '__main__':
     
+    loader = unittest.TestLoader()
     suite = unittest.TestSuite()
-    suite.addTest(unittest.makeSuite(TestPrepData))
-    suite.addTest(unittest.makeSuite(TestWordFrequency))
-    suite.addTest(unittest.makeSuite(TestLetterFrequency))
-    suite.addTest(unittest.makeSuite(TestGetFrequentWords))
-    suite.addTest(unittest.makeSuite(TestSimilarity))
-    suite.addTest(unittest.makeSuite(TestTFIDF))
+    suite.addTests(loader.loadTestsFromTestCase(TestPrepData))
+    suite.addTests(loader.loadTestsFromTestCase(TestWordFrequency))
+    suite.addTests(loader.loadTestsFromTestCase(TestLetterFrequency))
+    suite.addTests(loader.loadTestsFromTestCase(TestGetFrequentWords))
+    suite.addTests(loader.loadTestsFromTestCase(TestSimilarity))
+    suite.addTests(loader.loadTestsFromTestCase(TestTFIDF))
     result = unittest.TextTestRunner(verbosity=4, resultclass=Results_600).run(suite)
 
     output = result.getOutput()
