@@ -228,21 +228,20 @@ def get_tfidf(tf_file_path, idf_file_paths):
 
 
 if __name__ == "__main__":
-    print(text_to_list("hello  it is\nme\rmario"))
     pass
     ###############################################################
     ## Uncomment the following lines to test your implementation ##
     ###############################################################
 
     ## Tests Problem 0: Prep Data
-    # test_directory = "assignments/ps3/tests/student_tests/"
+    # test_directory = "tests/student_tests/"
     # hello_world, hello_friend = load_file(test_directory + 'hello_world.txt'), load_file(test_directory + 'hello_friends.txt')
     # world, friend = text_to_list(hello_world), text_to_list(hello_friend)
     # print(world)      # should print ['hello', 'world', 'hello']
     # print(friend)     # should print ['hello', 'friends']
 
     ## Tests Problem 1: Get Frequencies
-    # test_directory = "assignments/ps3/tests/student_tests/"
+    # test_directory = "tests/student_tests/"
     # hello_world, hello_friend = load_file(test_directory + 'hello_world.txt'), load_file(test_directory + 'hello_friends.txt')
     # world, friend = text_to_list(hello_world), text_to_list(hello_friend)
     # world_word_freq = get_frequencies(world)
@@ -280,8 +279,8 @@ if __name__ == "__main__":
     # print(most_frequent)      # should print ["hello", "world"]
 
     ## Tests Problem 5: Find TF-IDF
-    # tf_text_file = 'assignments/ps3/tests/student_tests/hello_world.txt'
-    # idf_text_files = ['assignments/ps3/tests/student_tests/hello_world.txt', 'assignments/ps3/tests/student_tests/hello_friends.txt']
+    # tf_text_file = 'tests/student_tests/hello_world.txt'
+    # idf_text_files = ['tests/student_tests/hello_world.txt', 'tests/student_tests/hello_friends.txt']
     # tf = get_tf(tf_text_file)
     # idf = get_idf(idf_text_files)
     # tf_idf = get_tfidf(tf_text_file, idf_text_files)

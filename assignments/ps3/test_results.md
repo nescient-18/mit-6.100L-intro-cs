@@ -1,5 +1,5 @@
 ```
-(base) [zach@zach ps3]$ /bin/python "/home/zach/Documents/Computer Science/6.100L (Fall 2022)/mit-6.100L-intro-cs/assignments/ps3/test_ps3_student.py"
+(mit) [zach@zach ps3]$ /bin/python "/home/zach/Documents/Computer Science/6.100L (Fall 2022)/mit-6.100L-intro-cs/assignments/ps3/tests/test_ps3_student.py"
 test_prep_1a (__main__.TestPrepData.test_prep_1a) ... ok
 test_prep_all_whitespace (__main__.TestPrepData.test_prep_all_whitespace) ... ok
 test_prep_hello_world (__main__.TestPrepData.test_prep_hello_world) ... ok
